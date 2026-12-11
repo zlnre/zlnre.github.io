@@ -30,11 +30,13 @@ I'm interested in working in IT within the public sector.
 
 ### Certification
 - **정보처리기사**
-- 빅데이터분석기사
+- **빅데이터분석기사**
+- **TOPCIT Level 4**
 - **ADsP**
 - **SQLD**
 - **한국사능력검정시험 1급**
 - OPIc IH
+- 실용글쓰기 준2급
 
 <!--
 ### Experiences
